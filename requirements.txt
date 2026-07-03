@@ -1,0 +1,17 @@
+radon==6.0.1
+pylint==3.2.6
+bandit==1.7.9
+semgrep==1.78.0
+pandas==2.2.2
+scikit-learn==1.5.1
+joblib==1.4.2
+transformers==4.44.0
+peft==0.12.0
+datasets==2.20.0
+accelerate==0.33.0
+bitsandbytes==0.43.3
+torch==2.3.1
+PyGithub==2.3.0
+gitpython==3.1.43
+ollama==0.3.0
+tqdm==4.66.4
